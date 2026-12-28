@@ -15,7 +15,7 @@ class SellerRuntime{
     const names=(this.network.tools||[]).map(item=>item.name);
     if(new Set(names).size!==names.length||!names.includes(entry.front_man))throw new Error('Supplier agent graph is invalid.');
     for(const action of getActions())this.actions.set(action.name,action);
-    this.bind();$('#seller-runtime-status').textContent='Published agent network ready';$('#seller-runtime-dot').classList.add('ready');
+    this.bind();$('#seller-runtime-dot')?.classList.add('ready');$('#seller-runtime-status').textContent='Published agent network ready';
     await this.renderCatalog();
   }
   bind(){
