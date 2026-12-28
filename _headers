@@ -1,0 +1,23 @@
+/agent-manifest.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-store
+  Content-Type: application/json; charset=utf-8
+
+/akwaaba_catalog.network.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-store
+  Content-Type: application/json; charset=utf-8
+
+/links.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-store
+  Content-Type: application/json; charset=utf-8
+
+/bridge/bridge-tools.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-store
+  Content-Type: application/json; charset=utf-8
+
+/catalog.json
+  Cache-Control: no-store
+  Content-Type: application/json; charset=utf-8

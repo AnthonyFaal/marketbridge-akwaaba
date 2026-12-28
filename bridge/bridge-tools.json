@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "actions": [
+    {
+      "name": "get_inventory",
+      "description": "Read this supplier's public synthetic catalogue. Returns matching product names, units, listed unit prices in GHS and a stock snapshot. Does not reserve inventory.",
+      "effect": "read",
+      "callerOrigins": ["*"],
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {"type":"string","maxLength":120,"description":"Product description or category to search."},
+          "quantity": {"type":"integer","minimum":1,"maximum":10000,"description":"Quantity for indicative arithmetic only; no stock reservation."}
+        },
+        "required": ["query","quantity"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_supplier_terms",
+      "description": "Read this supplier's published demo terms, including delivery areas and payment methods.",
+      "effect": "read",
+      "callerOrigins": ["*"],
+      "parameters": {"type":"object","properties":{},"required":[],"additionalProperties":false}
+    }
+  ]
+}

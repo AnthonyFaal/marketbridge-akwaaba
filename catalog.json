@@ -1,0 +1,22 @@
+{
+  "supplierId": "akwaaba-wholesale-demo",
+  "supplierName": "Akwaaba Wholesale",
+  "demoData": true,
+  "currency": "GHS",
+  "updatedAt": "2026-12-27T00:00:00.000Z",
+  "products": [
+    {"id":"AW-RICE-J25","name":"Jasmine rice","category":"Grains","unit":"25 kg bag","unitPrice":405,"stockUnits":31,"minimumOrder":1,"notes":"Polished long-grain jasmine rice."},
+    {"id":"AW-RICE-B25","name":"Local brown rice","category":"Grains","unit":"25 kg bag","unitPrice":300,"stockUnits":20,"minimumOrder":1,"notes":"Locally sourced brown rice."},
+    {"id":"AW-PASTE-24","name":"Tomato paste","category":"Cooking essentials","unit":"carton of 24 × 400 g","unitPrice":280,"stockUnits":10,"minimumOrder":1,"notes":"Carton contains 24 tins."},
+    {"id":"AW-OIL-V5","name":"Vegetable oil","category":"Cooking essentials","unit":"5 litre bottle","unitPrice":110,"stockUnits":35,"minimumOrder":1,"notes":"Sealed 5 litre bottle."},
+    {"id":"AW-EGG-30","name":"Farm eggs","category":"Fresh produce","unit":"crate of 30","unitPrice":70,"stockUnits":42,"minimumOrder":1,"notes":"Fresh eggs, one crate per unit."}
+  ],
+  "terms": {
+    "deliveryAreas": ["Accra","Tema","Kasoa","Spintex"],
+    "deliveryFee": "Not specified in this demo catalogue; confirm directly with the supplier.",
+    "paymentMethods": ["Mobile Money","Bank transfer","Cash on collection"],
+    "leadTime": "Not specified in this demo catalogue.",
+    "returns": "Not specified in this demo catalogue.",
+    "minimumOrderNote": "Minimum quantities are listed per item. Availability can change; confirm before purchase."
+  }
+}

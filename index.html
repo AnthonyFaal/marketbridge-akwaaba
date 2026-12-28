@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="Akwaaba Wholesale independent supplier catalogue and published agent network. Demonstration data only.">
+  <title>Akwaaba Wholesale — Supplier catalogue</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/akwaaba-mark.svg">
+  <link rel="stylesheet" href="./seller.css">
+  <script type="module" src="./supplier-runtime.js"></script>
+</head>
+<body data-network-name="akwaaba_catalog" style="--seller-accent:#38596a;--seller-tint:#e8edef">
+  <a class="skip-link" href="#catalogue">Skip to catalogue</a>
+  <header class="seller-top">
+    <a class="seller-brand" href="./" aria-label="Akwaaba Wholesale home">
+      <img class="seller-symbol" src="./assets/akwaaba-mark.svg" alt="">
+      <span class="seller-brand-copy"><strong>Akwaaba Wholesale</strong><small>INDEPENDENT SUPPLIER WEBSITE</small></span>
+    </a>
+    <div class="seller-top-right"><span class="seller-origin-label"><i></i> Public catalogue</span><span class="seller-top-divider"></span><span class="seller-currency">Prices in GH¢</span></div>
+  </header>
+
+  <main class="seller-main">
+    <nav class="seller-breadcrumb" aria-label="Breadcrumb"><span>Supplier directory</span><span>/</span><strong>Akwaaba Wholesale</strong></nav>
+
+    <section class="seller-hero">
+      <div class="seller-hero-copy">
+        <p class="seller-kicker">SUPPLIER PROFILE <span>·</span> GHANA</p>
+        <h1>Wholesale essentials.<br><em>Straightforward listings.</em></h1>
+        <p class="seller-lede">Wholesale food items and kitchen essentials. Browse the items and terms this website publishes, or ask our supplier agent a question. All catalogue values on this page are synthetic demonstration data.</p>
+        <div class="seller-highlights"><span><b>GHS</b> local pricing</span><span><b>PUBLIC</b> product list</span><span><b>OPEN</b> agent network</span></div>
+      </div>
+      <aside class="seller-profile-stamp" aria-label="Supplier network identity">
+        <span class="stamp-index">SUPPLIER / 02</span>
+        <img class="stamp-monogram" src="./assets/akwaaba-mark.svg" alt="">
+        <strong>Akwaaba Wholesale</strong>
+        <small>Publisher-controlled catalogue</small>
+        <span id="seller-runtime-status" class="seller-network-state"><i id="seller-runtime-dot"></i> Loading published network…</span>
+      </aside>
+    </section>
+
+
+    <figure class="seller-feature-image">
+      <img src="./assets/akwaaba-feature.webp" alt="Illustrative selection of wholesale grocery staples including grains, cooking oil, eggs and tomato paste." width="1600" height="760" loading="lazy" decoding="async">
+      <figcaption><span>Wholesale essentials · Illustrative catalogue imagery</span><span>Images are illustrative, not live stock evidence.</span></figcaption>
+    </figure>
+    <section class="catalog-section" id="catalogue">
+      <div class="catalog-heading">
+        <div><p class="seller-kicker">PUBLIC PRODUCT LIST</p><h2>Catalogue</h2><p>Listed unit prices and stock snapshots are not guaranteed offers.</p></div>
+        <div class="catalog-tools"><span id="seller-catalog-date" class="catalog-date">Loading catalogue…</span><button id="seller-refresh" class="catalog-refresh" type="button">Refresh snapshot <span>↻</span></button></div>
+      </div>
+      <div class="catalog-table">
+        <div class="catalog-columns" aria-hidden="true"><span>Photo</span><span>Category</span><span>Product</span><span>Pack or unit</span><span>Listed price</span><span>Stock snapshot</span></div>
+        <div id="seller-products" class="product-grid" aria-live="polite"><div class="catalog-loading">Loading published products…</div></div>
+      </div>
+      <div class="terms-block"><span class="terms-heading">PUBLISHED SUPPLIER TERMS</span><p id="seller-terms">Delivery and payment information is loading…</p></div>
+      <p id="seller-catalog-disclaimer" class="catalog-disclaimer">DEMO DATA NOTICE — Prices, stock counts and supplier terms shown here are synthetic examples. Product photographs are illustrative and do not verify stock, packaging or supplier identity. Confirm current details directly with the seller before making a buying decision.</p>
+    </section>
+
+    <section class="agent-section" id="agent">
+      <div class="agent-left">
+        <p class="seller-kicker">QUESTIONS ABOUT THIS SITE</p>
+        <h2>Ask the<br><em>supplier desk.</em></h2>
+        <p>The supplier agent can read this website's public product list and terms. It does not take orders, reserve stock, contact customers or accept payment.</p>
+        <div class="seller-agent-note"><span class="note-rule"></span><div><strong>Independent by design</strong><small>This site's agent network is published separately from the MarketBridge buyer workspace.</small></div></div>
+      </div>
+      <div class="seller-chat-card">
+        <div class="seller-chat-head"><div><img class="seller-agent-mark" src="./assets/akwaaba-mark.svg" alt=""><div><strong>Akwaaba Wholesale assistant</strong><small>Public catalogue information</small></div></div><span class="seller-live-label">PUBLISHED NETWORK</span></div>
+        <div id="seller-error" class="seller-error" hidden></div>
+        <div id="seller-chat-messages" class="seller-chat-messages" aria-live="polite" aria-relevant="additions text">
+          <article class="seller-message from-agent"><span>SUPPLIER DESK</span><p>Ask about listed products, pack sizes, unit prices, stock snapshots, delivery areas or accepted payment methods. I can only report what this site publishes.</p></article>
+        </div>
+        <form id="seller-chat-form" class="seller-chat-form">
+          <label class="sr-only" for="seller-chat-input">Ask the Akwaaba Wholesale supplier agent</label>
+          <textarea id="seller-chat-input" data-agent-check="input" rows="3" placeholder="Ask about a product, price or supplier term…"></textarea>
+          <div class="seller-send-row"><small>Responses use this site's published data.</small><button id="seller-send" class="seller-send" data-agent-check="send" type="submit">Send question <span>→</span></button></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="seller-settings" id="model-settings">
+      <div><p class="seller-kicker">OPTIONAL MODEL CONNECTION</p><h3>Use your own model</h3><p>Natural-language answers require a model key. The key stays in this browser tab and is sent only to the model router you specify.</p></div>
+      <form id="seller-settings">
+        <div class="seller-fields">
+          <label>Router base URL<input id="seller-router" type="url" value="https://openrouter.ai/api/v1" autocomplete="off" spellcheck="false"></label>
+          <label>Model ID<input id="seller-model" type="text" value="openai/gpt-4o-mini" autocomplete="off" spellcheck="false"></label>
+          <label>API key<input id="seller-key" data-agent-check="key" type="password" autocomplete="off" placeholder="Paste your key"></label>
+        </div>
+        <button class="seller-connect" data-agent-check="key-save" type="submit">Save model settings</button>
+        <span id="seller-key-state" class="seller-key-state">NOT CONNECTED</span>
+        <small id="seller-key-note">No model key is stored or included in this website's public files.</small>
+      </form>
+    </section>
+  </main>
+  <footer class="seller-footer"><a href="#top" class="seller-footer-brand">Akwaaba Wholesale</a><span>Independent supplier website · akwaaba_catalog</span><span>Demo data only · Verify directly before purchase.</span></footer>
+</body>
+</html>

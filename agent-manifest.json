@@ -1,0 +1,85 @@
+{
+  "brand": "Akwaaba Wholesale | Supplier Network",
+  "networks": [
+    {
+      "name": "akwaaba_catalog",
+      "front_man": "akwaaba_supplier_assistant",
+      "hocon": "./akwaaba_catalog.network.json",
+      "description": "Ask Akwaaba Wholesale about its published demo product catalogue, stock snapshot and supplier terms.",
+      "tags": [
+        "agentic-web",
+        "supplier-catalogue",
+        "ghana",
+        "wholesale"
+      ],
+      "sample_queries": [
+        "Do you list jasmine rice 25 kg bags, and what is the unit price?",
+        "How many crates of eggs are in the published stock snapshot?",
+        "Which areas do you publish as delivery areas?",
+        "Can you guarantee tomorrow delivery and extend 60-day credit?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://openrouter.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://openrouter.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This seller network does not call any peer networks."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "akwaaba_catalog",
+    "front_man": "akwaaba_supplier_assistant",
+    "available": false,
+    "reason": "This browser-hosted demonstration publishes a portable network bundle; it does not host a public MCP server."
+  },
+  "theme": {
+    "primary": "#315b71"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "akwaaba_catalog",
+        "front_man": "akwaaba_supplier_assistant",
+        "aliases": [
+          "akwaaba_catalog",
+          "akwaaba_supplier_assistant"
+        ],
+        "url": "akwaaba_catalog"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_inventory",
+      "get_supplier_terms"
+    ],
+    "effects": {
+      "read": [
+        "get_inventory",
+        "get_supplier_terms"
+      ]
+    }
+  }
+}
